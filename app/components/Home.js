@@ -352,7 +352,7 @@ export default function Home({ adminId, posterId, param, param2, linkConfig }) {
             </button>
 
             <a
-              href="https://cash.app/launch/bitcoin"
+              href="https://cash.app/widget/bitcoin/send"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full h-12 rounded-full bg-white hover:bg-white/90 text-black font-bold text-[15px] flex items-center justify-center gap-2 transition active:scale-[0.98] shadow-lg"
